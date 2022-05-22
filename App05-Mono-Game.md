@@ -35,7 +35,7 @@ The game must contain the following basic general features
 12. The game contains music
 
 # Game Use Case Diagram (20 Marks)
-!use case Diagram(https://github.com/Jyotidevi001/JN_GAME/blob/master/app05.docx)
+![use case Diagram](https://github.com/Jyotidevi001/JN_GAME/blob/master/app05.docx)
 *This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
 # Use Case Descriptions (20 Marks)
 *This must be created before coding starts and you tutor should mark it before you start coding in week 11*
